@@ -130,12 +130,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.89.0"
+        "latest": "0.90.0"
       },
       "versions": [
         {
-          "version": "0.89.0",
-          "publishTimestamp": 1796024487,
+          "version": "0.90.0",
+          "publishTimestamp": 1796087439,
           "source": {
             "type": "npm"
           },
@@ -191,12 +191,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.5.57"
+        "latest": "0.5.58"
       },
       "versions": [
         {
-          "version": "0.5.57",
-          "publishTimestamp": 1795977143,
+          "version": "0.5.58",
+          "publishTimestamp": 1796063367,
           "source": {
             "type": "npm"
           },
