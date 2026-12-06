@@ -130,17 +130,17 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.90.1"
+        "latest": "0.91.0"
       },
       "versions": [
         {
-          "version": "0.90.1",
-          "publishTimestamp": 1796236774,
+          "version": "0.91.0",
+          "publishTimestamp": 1796498109,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.4"
           }
         }
       ]
@@ -191,12 +191,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.5.60"
+        "latest": "0.5.61"
       },
       "versions": [
         {
-          "version": "0.5.60",
-          "publishTimestamp": 1796322187,
+          "version": "0.5.61",
+          "publishTimestamp": 1796495653,
           "source": {
             "type": "npm"
           },
