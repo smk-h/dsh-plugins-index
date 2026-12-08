@@ -93,12 +93,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "3.9.0"
+        "latest": "3.9.1"
       },
       "versions": [
         {
-          "version": "3.9.0",
-          "publishTimestamp": 1796631434,
+          "version": "3.9.1",
+          "publishTimestamp": 1796692672,
           "source": {
             "type": "npm"
           },
@@ -130,12 +130,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.91.0"
+        "latest": "0.91.1"
       },
       "versions": [
         {
-          "version": "0.91.0",
-          "publishTimestamp": 1796498109,
+          "version": "0.91.1",
+          "publishTimestamp": 1796692498,
           "source": {
             "type": "npm"
           },
@@ -191,12 +191,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.5.62"
+        "latest": "0.5.63"
       },
       "versions": [
         {
-          "version": "0.5.62",
-          "publishTimestamp": 1796581934,
+          "version": "0.5.63",
+          "publishTimestamp": 1796668363,
           "source": {
             "type": "npm"
           },
