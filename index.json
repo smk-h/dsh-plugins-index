@@ -205,6 +205,47 @@
           }
         }
       ]
+    },
+    {
+      "name": "ds-harness-remote",
+      "title": "DS Harness Remote",
+      "icon": "icons/ds-harness-remote.png",
+      "description": {
+        "en": "P2P-based, end-to-end encrypted remote access to DeepSeek Harness, CodeX, Claude Code, Pi, and other workspaces from web and mobile clients.",
+        "zh": "基于 P2P 与端到端加密的远程访问方案，支持从 Web、PC 和移动端访问本地 DeepSeek Harness、Codex、Claude Code 等工作区。"
+      },
+      "author": "liguobao",
+      "homepage": "https://github.com/liguobao/ds-harness-remote#readme",
+      "repository": {
+        "url": "https://github.com/liguobao/ds-harness-remote"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "codex",
+          "remote-development",
+          "end-to-end-encryption",
+          "webrtc"
+        ]
+      },
+      "dist-tags": {
+        "latest": "0.6.11"
+      },
+      "versions": [
+        {
+          "version": "0.6.11",
+          "publishTimestamp": 1797157700,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1"
+          }
+        }
+      ]
     }
   ]
 }

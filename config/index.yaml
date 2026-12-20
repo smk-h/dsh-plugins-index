@@ -19,6 +19,7 @@ sources:
     - dsh-sessions-manager
     - dsh-context
     - dsh-mnemon
+    - ds-harness-remote
 
 overrides:
   '@smai-kit/dsh-smkit':
@@ -39,3 +40,9 @@ overrides:
   dsh-context:
     title: Context
     icon: icons/dsh-context.svg
+  ds-harness-remote:
+    title: DS Harness Remote
+    icon: icons/ds-harness-remote.png
+    description:
+      en: 'P2P-based, end-to-end encrypted remote access to DeepSeek Harness, CodeX, Claude Code, Pi, and other workspaces from web and mobile clients.'
+      zh: 基于 P2P 与端到端加密的远程访问方案，支持从 Web、PC 和移动端访问本地 DeepSeek Harness、Codex、Claude Code 等工作区。

@@ -15,15 +15,16 @@ dsh-plugins-index/
 └── node_modules/      # 依赖目录，已 gitignore
 ```
 
-`index.json` 目前列出五个插件：
+`index.json` 目前列出六个插件：
 
 | 插件 | 来源 | 收录版本 |
 |---|---|---|
-| `@smai-kit/dsh-smkit` | npm | 1.20.1 |
-| `dsh-better-sidebar` | npm | 0.31.1 |
-| `dsh-sessions-manager` | npm | 3.7.10 |
-| `dsh-context` | npm | 0.83.1 |
-| `dsh-mnemon` | npm | 0.5.44 |
+| `@smai-kit/dsh-smkit` | npm | 1.28.0 |
+| `dsh-better-sidebar` | npm | 0.35.1 |
+| `dsh-sessions-manager` | npm | 3.9.8 |
+| `dsh-context` | npm | 0.97.0 |
+| `dsh-mnemon` | npm | 0.5.72 |
+| `ds-harness-remote` | npm | 0.6.11 |
 
 每个插件只保留一个版本（即发布时的 `latest`），不收录历史版本与 `beta` / `alpha` 渠道：索引用于“装到当前最新”，回滚或旧版本请直接走 `dsh plugin add <name>@<version>`。
 
