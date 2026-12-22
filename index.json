@@ -59,12 +59,12 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "dist-tags": {
-        "latest": "0.35.1"
+        "latest": "0.36.0"
       },
       "versions": [
         {
-          "version": "0.35.1",
-          "publishTimestamp": 1797153598,
+          "version": "0.36.0",
+          "publishTimestamp": 1797934978,
           "source": {
             "type": "npm"
           },
@@ -130,12 +130,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.98.0"
+        "latest": "0.99.0"
       },
       "versions": [
         {
-          "version": "0.98.0",
-          "publishTimestamp": 1797858361,
+          "version": "0.99.0",
+          "publishTimestamp": 1797903932,
           "source": {
             "type": "npm"
           },
