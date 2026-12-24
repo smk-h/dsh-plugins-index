@@ -191,17 +191,17 @@
         ]
       },
       "dist-tags": {
-        "latest": "1.0.2"
+        "latest": "1.0.3"
       },
       "versions": [
         {
-          "version": "1.0.2",
-          "publishTimestamp": 1798029815,
+          "version": "1.0.3",
+          "publishTimestamp": 1798085216,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+            "dsh": ">=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1"
           }
         }
       ]
