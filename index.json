@@ -35,12 +35,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "1.28.1"
+        "latest": "1.29.0"
       },
       "versions": [
         {
-          "version": "1.28.1",
-          "publishTimestamp": 1798369343,
+          "version": "1.29.0",
+          "publishTimestamp": 1798414581,
           "source": {
             "type": "npm"
           },
@@ -59,17 +59,17 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "dist-tags": {
-        "latest": "0.36.0"
+        "latest": "0.37.0"
       },
       "versions": [
         {
-          "version": "0.36.0",
-          "publishTimestamp": 1797934978,
+          "version": "0.37.0",
+          "publishTimestamp": 1798395143,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.3.0-rc.1 <0.4.0"
+            "dsh": ">=0.4.0-rc.1 <0.5.0"
           }
         }
       ]
@@ -77,7 +77,7 @@
     {
       "name": "dsh-sessions-manager",
       "title": "Sessions Manager",
-      "description": "DSH 会话管理插件：设置面板与侧栏 ⋯ 菜单两个入口，删除进回收站、跨工作区移动、子代理与旁支血缘、空白会话清理，附磁盘占用与会话详情。支持 DSH 0.2 及以上，已核验覆盖至 0.4.0-rc.1（React 18/19）。Session manager for DeepSeek Harness: trash, move, lineage. Supports DSH 0.2+, verified through 0.4.0-rc.1.",
+      "description": "DSH 会话管理插件：设置面板与侧栏 ⋯ 菜单两个入口，删除进回收站、跨工作区移动、子代理与旁支血缘、空白会话清理，附磁盘占用与会话详情。支持 DSH 0.2.0 及以上，已核验覆盖至 0.4.0-rc.1（React 18/19）。Session manager for DeepSeek Harness: trash, move, lineage. Supports DSH 0.2.0+, verified through 0.4.0-rc.1.",
       "homepage": "https://github.com/TOBYCAI/dsh-sessions-manager#readme",
       "repository": {
         "url": "https://github.com/TOBYCAI/dsh-sessions-manager"
@@ -93,12 +93,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "3.10.0"
+        "latest": "3.10.2"
       },
       "versions": [
         {
-          "version": "3.10.0",
-          "publishTimestamp": 1798349145,
+          "version": "3.10.2",
+          "publishTimestamp": 1798469607,
           "source": {
             "type": "npm"
           },
@@ -130,12 +130,12 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.101.1"
+        "latest": "0.101.2"
       },
       "versions": [
         {
-          "version": "0.101.1",
-          "publishTimestamp": 1798385827,
+          "version": "0.101.2",
+          "publishTimestamp": 1798444158,
           "source": {
             "type": "npm"
           },
@@ -232,17 +232,17 @@
         ]
       },
       "dist-tags": {
-        "latest": "0.6.12"
+        "latest": "0.6.13"
       },
       "versions": [
         {
-          "version": "0.6.12",
-          "publishTimestamp": 1797845143,
+          "version": "0.6.13",
+          "publishTimestamp": 1798392217,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1"
+            "dsh": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0 || >=0.3.0-alpha.1 || >=0.4.0-alpha.1 || >=0.4.1-0 || >=0.4.2-0 || >=0.4.3-0 || >=0.4.4-0 || >=0.4.5-0 || >=0.4.6-0 || >=0.4.7-0 || >=0.4.8-0 || >=0.4.9-0"
           }
         }
       ]
